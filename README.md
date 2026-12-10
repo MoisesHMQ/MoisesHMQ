@@ -16,7 +16,7 @@
 
 Desenvolvo APIs, integrações entre sistemas e aplicações web de ponta a ponta, do banco de dados ao front-end. Gosto de código organizado, arquitetura clara e soluções simples de manter.
 
-> 🇺🇸 Full stack developer focused on APIs, system integrations and web applications, from database to front-end.
+> Full stack developer focused on APIs, system integrations and web applications, from database to front-end.
 
 ## Tecnologias
 
