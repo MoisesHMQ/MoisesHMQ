@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Moisés Mendes Aquino 👋</h1>
+<h1 align="center">Olá, eu sou o Moisés Mendes Aquino</h1>
 
 <p align="center">
   <b>Desenvolvedor Full Stack</b> · APIs, integrações e aplicações web
@@ -12,7 +12,7 @@
 
 ---
 
-## 🧑‍💻 Sobre mim
+## Sobre mim
 
 Desenvolvo APIs, integrações entre sistemas e aplicações web de ponta a ponta, do banco de dados ao front-end. Gosto de código organizado, arquitetura clara e soluções simples de manter.
 
@@ -24,13 +24,13 @@ Desenvolvo APIs, integrações entre sistemas e aplicações web de ponta a pont
   <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,ts,js,cs,dotnet,angular,html,css,postgres,sqlite,docker,aws,git&perline=8" alt="Tecnologias" />
 </p>
 
-## 📊 Estatísticas
+## Estatísticas
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MoisesHMQ&theme=github-light&hide_border=true" alt="GitHub Streak" />
 </p>
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 | Projeto | Descrição | Stack |
 |---|---|---|
