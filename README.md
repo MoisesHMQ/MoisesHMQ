@@ -24,6 +24,15 @@ Desenvolvo APIs, integrações entre sistemas e aplicações web de ponta a pont
   <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,ts,js,cs,dotnet,angular,html,css,postgres,sqlite,docker,aws,git&perline=8" alt="Tecnologias" />
 </p>
 
+## 📊 Estatísticas
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MoisesHMQ&theme=github-light&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MoisesHMQ&theme=github" alt="Linguagens mais usadas" />
+</p>
+
 ## 🚀 Projetos em destaque
 
 | Projeto | Descrição | Stack |
