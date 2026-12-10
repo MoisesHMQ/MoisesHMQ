@@ -29,6 +29,7 @@ Desenvolvo APIs, integrações entre sistemas e aplicações web de ponta a pont
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MoisesHMQ&theme=github-light&hide_border=true" alt="GitHub Streak" />
 </p>
+
 ## 🚀 Projetos em destaque
 
 | Projeto | Descrição | Stack |
