@@ -8,6 +8,9 @@
   <a href="https://www.linkedin.com/in/moises-aquino/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://github.com/MoisesHMQ/MoisesHMQ/blob/main/Curriculo-Moises-Aquino.pdf">
+    <img src="https://img.shields.io/badge/Currículo-PDF-555555?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo" />
+  </a>
 </p>
 
 ---
