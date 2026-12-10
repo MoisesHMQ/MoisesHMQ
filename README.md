@@ -20,16 +20,8 @@ Desenvolvo APIs, integrações entre sistemas e aplicações web de ponta a pont
 
 ## Tecnologias
 
-**Foco principal: C# e .NET**
-
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C# e .NET" />
-</p>
-
-**Também trabalho com**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go,python,fastapi,nodejs,ts,js,angular,html,css,postgres,sqlite,docker,aws,git&perline=8" alt="Outras tecnologias" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,go,python,fastapi,nodejs,ts,js,angular,html,css,postgres,sqlite,docker,aws,git&perline=8" alt="Tecnologias" />
 </p>
 
 ## Estatísticas
