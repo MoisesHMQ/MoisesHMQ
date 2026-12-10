@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Moisés Mendes Aquino</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · APIs, integrações e aplicações web
+  <b>Desenvolvedor Full Stack · C# / .NET</b>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@ Desenvolvo APIs, integrações entre sistemas e aplicações web de ponta a pont
 **Também trabalho com**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,ts,js,angular,html,css,postgres,sqlite,docker,aws,git&perline=8" alt="Outras tecnologias" />
+  <img src="https://skillicons.dev/icons?i=go,python,fastapi,nodejs,ts,js,angular,html,css,postgres,sqlite,docker,aws,git&perline=8" alt="Outras tecnologias" />
 </p>
 
 ## Estatísticas
